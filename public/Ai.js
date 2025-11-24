@@ -1,16 +1,14 @@
-// Firebase Configuration - Replace with your own credentials
 const firebaseConfig = {
-  apiKey: "YOUR_FIREBASE_API_KEY",
-  authDomain: "YOUR_PROJECT.firebaseapp.com",
-  projectId: "YOUR_PROJECT_ID",
-  storageBucket: "YOUR_PROJECT.firebasestorage.app",
-  messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
-  appId: "YOUR_APP_ID",
-  measurementId: "YOUR_MEASUREMENT_ID",
+  apiKey: "AIzaSyD9ghRnC-TMJ-TV6TJxdGH_7qgRsT6Po04",
+  authDomain: "project-d6110.firebaseapp.com",
+  projectId: "project-d6110",
+  storageBucket: "project-d6110.firebasestorage.app",
+  messagingSenderId: "402041654228",
+  appId: "1:402041654228:web:2430f53e2afb775e242441",
+  measurementId: "G-0ZLPYLVJ4Y",
 };
 
-// Groq API Key - Get your free key from: https://console.groq.com/keys
-const apiKey = "YOUR_GROQ_API_KEY";
+const apiKey = CONFIG.GROQ_API_KEY;
 let isChatOpen = false;
 let db;
 let productsData = [];

@@ -1,6 +1,8 @@
 # Environment Variables
 .env
 .env.local
+public/config.js
+config.js
 
 # Firebase
 .firebase/
